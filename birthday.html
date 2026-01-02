@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <title>生日快乐 🎂</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      background: linear-gradient(to bottom, #ffe9c6 0%, #ffd89b 30%, #f7efe5 100%);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: "Helvetica Neue", Arial, sans-serif;
+      color: #333;
+    }
+
+    .scene {
+      position: relative;
+      width: 420px;
+      height: 520px;
+      background: #fff;
+      border-radius: 24px;
+      box-shadow: 0 15px 35px rgba(0,0,0,0.12);
+      overflow: hidden;
+    }
+
+    /* 阳光 */
+    .sun {
+      position: absolute;
+      top: -40px;
+      right: -40px;
+      width: 160px;
+      height: 160px;
+      background: radial-gradient(circle, #fff6b0 0%, #ffd966 60%, transparent 70%);
+    }
+
+    /* 温泉 */
+    .onsen {
+      position: absolute;
+      bottom: 0;
+      width: 100%;
+      height: 45%;
+      background: #dff3f1;
+      border-top-left-radius: 50% 30%;
+      border-top-right-radius: 50% 30%;
+    }
+
+    /* 卡皮巴拉 */
+    .capybara {
+      position: absolute;
+      bottom: 120px;
+      left: 50%;
+      transform: translateX(-50%);
+      font-size: 120px;
+    }
+
+    .card {
+      position: absolute;
+      top: 60px;
+      width: 100%;
+      text-align: center;
+      padding: 0 30px;
+    }
+
+    h1 {
+      font-size: 30px;
+      margin-bottom: 20px;
+    }
+
+    p {
+      font-size: 18px;
+      line-height: 1.8;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="scene">
+    <div class="sun"></div>
+
+    <div class="card">
+      <h1>生日快乐 🎂</h1>
+      <p>
+        生日快乐！<br>
+        愿闭上眼睛许的愿望<br>
+        都可以实现～！
+      </p>
+    </div>
+
+    <div class="capybara">🐹</div>
+
+    <div class="onsen"></div>
+  </div>
+
+</body>
+</html>
